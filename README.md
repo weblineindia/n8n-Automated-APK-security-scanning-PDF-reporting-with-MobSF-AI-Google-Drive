@@ -35,7 +35,7 @@ This workflow is ideal for:
 ---
 
 ## **4. Requirements to Use This Workflow**
-- An n8n instance (self-hosted or cloud)  
+- An [n8n account](https://n8n.partnerlinks.io/om1efg2qgvwi) (self-hosted or cloud)  
 - A Google Drive account with a folder for APK uploads  
 - Docker installed to run MobSF locally  
 - MobSF API key  
